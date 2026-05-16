@@ -1,4 +1,4 @@
-# Welcome to the GlowSkin-Advanced-WEB-Project wiki!# 
+### Welcome to the GlowSkin-Advanced-WEB-Project wiki!
 ### This project aims to bridge the gap between AI technology and dermatological care.
 
 ## Core Concept:
